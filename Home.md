@@ -1,0 +1,3 @@
+Welcome to the coronatrackandpredict wiki!
+
+Project is still under initial construction. Our vision is to make a visualization tool which depicts the confirmed corona virus cases on map by country, and region if available, just like many other amazing tools does. Our program's difference will be the predicting the next cases using differential equations and optimize the model to predict as accurately as possible to help people to see the possible risks over the next few days. Our long term goal is to make this tool a simulation to be better prepared for the next outbreaks and help healthcare professionals to get ready. 
